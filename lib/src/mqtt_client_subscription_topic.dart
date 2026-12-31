@@ -46,7 +46,7 @@ class SubscriptionTopic extends Topic {
       final isLhsWildcard = lhsFragment == Topic.wildcard;
       // If the matchee does not have anything at this fragment level then
       // it's not a match.
-      // (this is the MQTT spec rule 'finance does not match finance/+')
+      // For this rule :- 'finance does not match finance/+'
       if (matcheeTopic.topicFragments.length <= i) {
         return false;
       }
