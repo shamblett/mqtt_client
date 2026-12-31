@@ -44,10 +44,10 @@ class SubscriptionTopic extends Topic {
         return true;
       }
       final isLhsWildcard = lhsFragment == Topic.wildcard;
-      // If we've reached a wildcard match but the matchee does
-      // not have anything at this fragment level then it's not a match.
-      // (this is the MQTT spec rule 'finance does not match finance/+'
-      if (isLhsWildcard && matcheeTopic.topicFragments.length <= i) {
+      // If the matchee does not have anything at this fragment level then
+      // it's not a match.
+      // (this is the MQTT spec rule 'finance does not match finance/+')
+      if (matcheeTopic.topicFragments.length <= i) {
         return false;
       }
       // if lhs is not a wildcard we need to check whether the
