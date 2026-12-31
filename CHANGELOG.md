@@ -1,3 +1,6 @@
+# 10.14.1
+- [PR 657](https://github.com/shamblett/mqtt_client/pull/657)
+
 # 10.14.0
 - [Issue 653](https://github.com/shamblett/mqtt_client/issues/653)
 

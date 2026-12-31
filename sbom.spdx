@@ -5,18 +5,18 @@ DocumentName: mqtt_client
 DocumentNamespace: https://pub.dev/packages/mqtt_client
 LicenseListVersion: 3.8
 Creator: Tool: https://pub.dev/packages/sbom
-Created: 2026-10-26T11:14:40Z
+Created: 2026-12-31T09:43:54Z
 
 
 PackageName: mqtt-client
 SPDXID: SPDXRef-Package-mqtt-client
-PackageVersion: 10.14.0
+PackageVersion: 10.14.1
 PackageFileName: mqtt_client
 PackageSupplier: NOASSERTION
 PackageOriginator: NOASSERTION
 PackageDownloadLocation: https://pub.dev/packages/mqtt_client
 FilesAnalyzed: true
-PackageVerificationCode: 5067529f90ee23d4717bedbd3a15cfb7952d8372
+PackageVerificationCode: 762991844b35c2936ade9817e013bddb6059b45d
 PackageHomePage: https://pub.dev/packages/mqtt_client
 PackageLicenseConcluded: MIT
 PackageLicenseInfoFromFiles: NOASSERTION
@@ -811,7 +811,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/mqtt_client_publishing_manager.dart
 SPDXID: SPDXRef-mqtt-client-publishing-manager-87
 FileType: SOURCE
-FileChecksum: SHA1: 138d588f903bdb300f610a8a510095a2ffbb37c5
+FileChecksum: SHA1: da6a5b2cf3823e5340440ec2ccffa8d447339e49
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -820,7 +820,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/mqtt_client_subscription.dart
 SPDXID: SPDXRef-mqtt-client-subscription-88
 FileType: SOURCE
-FileChecksum: SHA1: da6a5b2cf3823e5340440ec2ccffa8d447339e49
+FileChecksum: SHA1: f779f5d3f80e142c6c13391df1a28500a2bf277f
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -829,7 +829,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/mqtt_client_subscription_status.dart
 SPDXID: SPDXRef-mqtt-client-subscription-status-89
 FileType: SOURCE
-FileChecksum: SHA1: f779f5d3f80e142c6c13391df1a28500a2bf277f
+FileChecksum: SHA1: 423911ecc4a045cb35f12e6aea97114d31b97ffc
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -838,7 +838,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/mqtt_client_subscription_topic.dart
 SPDXID: SPDXRef-mqtt-client-subscription-topic-90
 FileType: SOURCE
-FileChecksum: SHA1: 423911ecc4a045cb35f12e6aea97114d31b97ffc
+FileChecksum: SHA1: 45aac84a8773293e68a2a267859178dd693daa96
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -847,7 +847,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/mqtt_client_subscriptions_manager.dart
 SPDXID: SPDXRef-mqtt-client-subscriptions-manager-91
 FileType: SOURCE
-FileChecksum: SHA1: 45aac84a8773293e68a2a267859178dd693daa96
+FileChecksum: SHA1: e784e8b29cb1721958efc4cb58dc6404cb400fe2
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -856,7 +856,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/mqtt_client_topic.dart
 SPDXID: SPDXRef-mqtt-client-topic-92
 FileType: SOURCE
-FileChecksum: SHA1: e784e8b29cb1721958efc4cb58dc6404cb400fe2
+FileChecksum: SHA1: 31a09a196acf4be0dd499c178f4c9a8d203dbeca
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -865,7 +865,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/mqtt_server_client.dart
 SPDXID: SPDXRef-mqtt-server-client-93
 FileType: SOURCE
-FileChecksum: SHA1: 31a09a196acf4be0dd499c178f4c9a8d203dbeca
+FileChecksum: SHA1: 0205a888b919fa924f8e473de7a913c4329a092a
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -874,7 +874,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/observable/observable.dart
 SPDXID: SPDXRef-observable-94
 FileType: SOURCE
-FileChecksum: SHA1: 0205a888b919fa924f8e473de7a913c4329a092a
+FileChecksum: SHA1: 97015478eed0650f718ae9b097d4468540f7328d
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -883,7 +883,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/observable/src/change_notifier.dart
 SPDXID: SPDXRef-change-notifier-95
 FileType: SOURCE
-FileChecksum: SHA1: 97015478eed0650f718ae9b097d4468540f7328d
+FileChecksum: SHA1: d5c3803c6637027acb1f91bbc4e4a94bbc0eaffb
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -892,7 +892,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/observable/src/observable.dart
 SPDXID: SPDXRef-observable-96
 FileType: SOURCE
-FileChecksum: SHA1: d5c3803c6637027acb1f91bbc4e4a94bbc0eaffb
+FileChecksum: SHA1: 7bf8c24993549cd6db522b5c3b335c56bfe49f32
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -901,7 +901,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/observable/src/records.dart
 SPDXID: SPDXRef-records-97
 FileType: SOURCE
-FileChecksum: SHA1: 7bf8c24993549cd6db522b5c3b335c56bfe49f32
+FileChecksum: SHA1: 80414836146b4bf8ee3b4744b20c791e5a56933e
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -910,7 +910,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/utility/mqtt_client_byte_buffer.dart
 SPDXID: SPDXRef-mqtt-client-byte-buffer-98
 FileType: SOURCE
-FileChecksum: SHA1: 80414836146b4bf8ee3b4744b20c791e5a56933e
+FileChecksum: SHA1: 8c3de8931970ff4b2b90705fa42414dbf30b8f9a
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -946,7 +946,7 @@ FileCopyrightText: NOASSERTION
 FileName: pubspec.yaml
 SPDXID: SPDXRef-pubspec-102
 FileType: TEXT
-FileChecksum: SHA1: 91d9352a417dd6619a25bc4f130bfc15291beb45
+FileChecksum: SHA1: c2b74f33a78ed367f972a5e817a61707b6204a25
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
